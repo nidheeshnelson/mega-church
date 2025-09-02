@@ -22,6 +22,9 @@ public class PersonDTO implements Serializable {
     @Schema(name = "name")
     private NameDTO name;
 
+    @Schema(name = "routingCode")
+    private NameDTO routingCode;
+
     @Schema(name = "personal")
     private PersonalInfoDTO personalInfo;
 

@@ -2,6 +2,7 @@ package io.github.nidheeshnelson.mega_church.common.model.person;
 
 import java.util.List;
 
+import io.github.nidheeshnelson.mega_church.common.dto.person.NameDTO;
 import io.github.nidheeshnelson.mega_church.common.model.address.embeddable.QuickAddress;
 import io.github.nidheeshnelson.mega_church.common.model.house.HouseholdEntity;
 import io.github.nidheeshnelson.mega_church.common.model.person.embeddable.Contact;
@@ -39,6 +40,10 @@ public class PersonEntity {
     @Schema(name = "name")
     @Embedded
     private Name name;
+
+    @Schema(name = "routingCode")
+    @Column(name = "routing_code")
+    private NameDTO routingCode;
 
     @Schema(name = "personal")
     @Embedded

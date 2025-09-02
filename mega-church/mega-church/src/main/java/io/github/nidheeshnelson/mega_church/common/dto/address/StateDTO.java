@@ -7,18 +7,21 @@ import io.swagger.v3.oas.annotations.media.Schema;
 import lombok.Data;
 
 @Data
-@Schema(description = "State or province details")
+@Schema(name = "StateDTO", description = "State or province details")
 public class StateDTO implements Serializable {
 
     @Serial
     private static final long serialVersionUID = 1L;
 
-    @Schema(description = "State code", example = "KL")
-    private String code;
+    @Schema(name = "stateId", description = "State code", example = "KL")
+    private String stateId;
 
-    @Schema(description = "State name", example = "Kerala")
-    private String name;
+    @Schema(name = "stateCode", description = "State code", example = "KL")
+    private String stateCode;
 
-    @Schema(description = "Country this state belongs to")
+    @Schema(name = "stateName", description = "State name", example = "Kerala")
+    private String stateName;
+
+    @Schema(name = "country", description = "Country this state belongs to")
     private CountryDTO country;
 }
