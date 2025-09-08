@@ -4,7 +4,7 @@ import java.io.Serial;
 import java.io.Serializable;
 import java.time.LocalDate;
 
-import io.github.nidheeshnelson.mega_church.common.dto.person.PersonDTO;
+import io.github.nidheeshnelson.mega_church.common.person.dto.PersonDTO;
 import io.github.nidheeshnelson.mega_church.modules.office.certificate.dto.TransferCertificateDTO;
 import io.swagger.v3.oas.annotations.media.Schema;
 import lombok.Data;

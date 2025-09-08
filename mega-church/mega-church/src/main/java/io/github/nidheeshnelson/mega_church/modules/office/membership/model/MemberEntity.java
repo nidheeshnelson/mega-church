@@ -2,7 +2,7 @@ package io.github.nidheeshnelson.mega_church.modules.office.membership.model;
 
 import java.time.LocalDate;
 
-import io.github.nidheeshnelson.mega_church.common.model.person.PersonEntity;
+import io.github.nidheeshnelson.mega_church.common.person.model.PersonEntity;
 import io.github.nidheeshnelson.mega_church.modules.office.certificate.dto.TransferCertificateDTO;
 import io.swagger.v3.oas.annotations.media.Schema;
 import jakarta.persistence.Column;
